@@ -11,6 +11,7 @@ How To add shaders to your stage:
 	curbg = bg;
 
 in total your code might look like this:
+
 ![unknown](https://user-images.githubusercontent.com/99294235/160322812-8e6c5457-cb09-4d86-a874-c665acde9b74.png)
 
 Important Note: in case '3dRed': and  curStage = '3dRed'; change 3dRed to your stage's name
